@@ -268,10 +268,11 @@ em assets/qr.png</div>
   var box=document.getElementById('qrBox'),lbl=document.getElementById('qrLabel');
   var img=new Image();img.src='assets/qr.png';img.alt='WeChat QR';
   img.onload=function(){box.innerHTML='';box.appendChild(img);};
+  var copied="Copiado: ", hint=" · clique para copiar";
   cid.addEventListener('click',function(){
     if(navigator.clipboard)navigator.clipboard.writeText(wid);
-    cid.textContent='已复制：'+wid;
-    setTimeout(function(){cid.textContent=wid+' · 点击复制';},1600);
+    cid.textContent=copied+wid;
+    setTimeout(function(){cid.textContent=wid+hint;},1600);
   });
   document.getElementById('wxBtn').addEventListener('click',function(e){
     e.preventDefault();cid.scrollIntoView({block:'center'});
