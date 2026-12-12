@@ -1,4 +1,4 @@
-# GEO Promo — Multilingual Static Site
+# Haifeng Content Studio (海峰内容工作室) · Geo Promo — Multilingual Static Site
 
 Static promo landing pages translated into the world's top 10 commercial languages. Pure HTML/CSS/JS, no build step, no backend, no secrets.
 
